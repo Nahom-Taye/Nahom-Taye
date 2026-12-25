@@ -1,5 +1,3 @@
-![Nahom Taye — Web and mobile developer](./banner.png)
-
 I’m an Information Systems student at **Hawassa University** based in Addis Ababa, Ethiopia. I build web and mobile apps, with a particular interest in how they handle data when connections drop or several people try to update the same record.
 
 [Email me](mailto:nahomtaye1924@gmail.com) · [View repositories](https://github.com/Nahom-Taye?tab=repositories) · [Try Awash Bus](https://awash-bus-booking.vercel.app/)
