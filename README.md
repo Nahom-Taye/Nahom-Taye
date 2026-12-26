@@ -1,15 +1,15 @@
 I’m an Information Systems student at **Hawassa University** based in Addis Ababa, Ethiopia. I build web and mobile apps, with a particular interest in how they handle data when connections drop or several people try to update the same record.
 
-[Email me](mailto:nahomtaye1924@gmail.com) · [View repositories](https://github.com/Nahom-Taye?tab=repositories) · [Try Awash Bus](https://awash-bus-booking.vercel.app/)
+[Email me](mailto:nahomtaye1924@gmail.com) · [View repositories](https://github.com/Nahom-Taye?tab=repositories) · [Open Fold](https://nahom-taye.github.io/fold/) · [Try Awash Bus](https://awash-bus-booking.vercel.app/)
 
 ## Selected work
 
-| [Awash Bus](https://github.com/Nahom-Taye/awash-bus-booking) | [Fold](https://github.com/Nahom-Taye/fold) |
+| [Awash Bus](https://github.com/Nahom-Taye/awash-bus-booking) | [Fold](https://nahom-taye.github.io/fold/) |
 | :--- | :--- |
-| [![Awash Bus homepage with English and Amharic controls](./awash.jpg)](https://awash-bus-booking.vercel.app/) | [![Fold public link form](./fold.jpg)](https://github.com/Nahom-Taye/fold) |
-| **Intercity travel** · Passengers choose seats and book for a group. Operators manage routes, schedules and bookings. | **Link sharing** · A local Python app creates public links through is.gd and saves repeat lookups in SQLite. |
+| [![Awash Bus homepage with English and Amharic controls](./awash.jpg)](https://awash-bus-booking.vercel.app/) | [![Fold public link form](./fold.jpg)](https://nahom-taye.github.io/fold/) |
+| **Intercity travel** · Passengers choose seats and book for a group. Operators manage routes, schedules and bookings. | **Link sharing** · Shorten a URL or download a QR code right in your browser. The Python edition caches links in SQLite. |
 | `Next.js` `TypeScript` `Prisma` `PostgreSQL` | `Python` `JavaScript` `SQLite` |
-| [Live site ↗](https://awash-bus-booking.vercel.app/) · [Source](https://github.com/Nahom-Taye/awash-bus-booking) | [Try a redirect ↗](https://is.gd/P4EIAm) · [Run locally](https://github.com/Nahom-Taye/fold#quick-start) |
+| [Live site ↗](https://awash-bus-booking.vercel.app/) · [Source](https://github.com/Nahom-Taye/awash-bus-booking) | [Live site ↗](https://nahom-taye.github.io/fold/) · [Source](https://github.com/Nahom-Taye/fold) |
 
 <img align="right" src="./planora.png" width="86" alt="Planora app icon">
 
