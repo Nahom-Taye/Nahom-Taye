@@ -23,7 +23,7 @@ What happens when two people update the same stock record? Our team at Hawassa U
 
 ![Bill and Product connect through Bill_Product, which records quantity](./schema.svg)
 
-`SQL Server` `T-SQL` `Transactions` `Query optimization` · [Explore the concurrency demos](https://github.com/Nahom-Taye/Supermarket-Management-System/tree/main/Supermarket%20Mnagement%20Sysytem%20Advanced%20project%20G-4/concurrency_demo)
+`SQL Server` `T-SQL` `Transactions` `Query optimization` · [Explore the concurrency demos](https://github.com/Nahom-Taye/Supermarket-Management-System/tree/main/Supermarket%20Management%20System%20%E2%80%94%20Advanced%20Project%20%28Group%204%29/concurrency_demo)
 
 ## Tools I use
 
