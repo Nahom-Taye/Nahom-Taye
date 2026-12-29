@@ -9,11 +9,9 @@ I’m an Information Systems student at **Hawassa University** based in Addis Ab
 | `Next.js` `TypeScript` `Prisma` `PostgreSQL` | `Python` `JavaScript` `SQLite` |
 | [Live site ↗](https://awash-bus-booking.vercel.app/) · [Source](https://github.com/Nahom-Taye/awash-bus-booking) | [Live site ↗](https://nahom-taye.github.io/fold/) · [Source](https://github.com/Nahom-Taye/fold) |
 
-### [1 Birr](https://github.com/Nahom-Taye/1-birr) · Personal expense tracker
+### [1 Birr](https://github.com/Nahom-Taye/1-birr)
 
-Track income and spending in Ethiopian birr, in English or Amharic. Explore a sample month or keep a separate personal ledger on your device. The Android app works offline.
-
-JavaScript · Java · Android WebView · [Source and setup](https://github.com/Nahom-Taye/1-birr#readme)
+A simple app for tracking daily expenses in Ethiopian birr.
 
 <img align="right" src="./planora.png" width="86" alt="Planora app icon">
 
